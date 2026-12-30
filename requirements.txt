@@ -1,0 +1,6 @@
+pyserial>=3.5
+esptool>=5.0
+littlefs-python>=0.12
+pyocd>=0.36
+stm32loader>=1.0
+intelhex
